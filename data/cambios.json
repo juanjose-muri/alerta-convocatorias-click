@@ -4,6 +4,37 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-11-29T16:17:34+00:00",
+      "fecha_texto": "29/11/2026 11:17 a. m.",
+      "agregadas": [
+        "Después de la alfabetización",
+        "Noticias | 17 May. 2016",
+        "Número 221 – Junio 2015",
+        "Noticias | 30 Jun. 2015",
+        "790 – Música e inclusión escolar en Montevideo",
+        "Podcast | 29 Oct. 2026"
+      ],
+      "agregadas_n": 6,
+      "quitadas_n": 6,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/22"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-11-29T16:17:34+00:00",
+      "fecha_texto": "29/11/2026 11:17 a. m.",
+      "agregadas": [
+        "Muy pronto encontraras de este tipo de oferta en el Boletín de Oferta Internacional"
+      ],
+      "agregadas_n": 1,
+      "quitadas_n": 60,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/23"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-11-28T16:12:08+00:00",
       "fecha_texto": "28/11/2026 11:12 a. m.",
       "agregadas": [
