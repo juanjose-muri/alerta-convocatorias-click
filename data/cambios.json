@@ -1,6 +1,62 @@
 {
   "cambios": [
     {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-03T09:05:11+00:00",
+      "fecha_texto": "03/12/2026 4:05 a. m.",
+      "agregadas": [
+        "Licitaciones ( 3403 )",
+        "3398",
+        "Perú",
+        "22 Dic. 2026 · 12:00",
+        "(Hora PER)",
+        "Ref. PS N° 03-2026-OEI · En presentación",
+        "PS Nº 03-2026-OEI “ADQUISICIÓN DE EQUIPOS TECNOLÓGICOS Y SOFTWARE ESPECIALIZADOS PARA EL CENAREBE ADSCRITO A LA DIRECCIÓN GENERAL DE SERVICIOS ESPECIALIZADOS – DIGESE”",
+        "Ref. Prestación servicios · En presentación",
+        "Invitación No 007-2026 para la contratación de un (1) profesional para desarrollar el rol de Relacionamiento Territorial para la CTeI, en el marco del Convenio SCTEI-CD-CC059-2026",
+        "Invitación No 006-2026 para la contratación de un (1) profesional para desarrollar el rol de apropiación social de la Ciencia, la Tecnología y la Innovación, en el marco del Convenio SCTEI-CD-CC059-2026",
+        "Invitación No 005-2026 para la contratación de un (1) profesional para desarrollar el rol de apoyo técnico en decisiones basadas en datos para el Agro, en el marco del Convenio SCTEI-CD-CC059-2026",
+        "Invitación No 004-2026 para la contratación de un (1) profesional para apoyar técnicamente la implementación, puesta en marcha y validación de los activos tecnológicos de las Unidades Demostrativas y de Validación Tecnológica Agropecuaria (UDVTA) y su transferencia a los productores, para la implementación de la estrategia «Agro Pulso», en el marco del Convenio SCTEI-CD-CC059-2026",
+        "6 Dic. 2026 · 23:59",
+        "Ref. 151/2026 · En fase de apresentação",
+        "Contratação de consultor PROJETO ABDI – TR 13438",
+        "Invitación No 003-2026 para la contratación de un (1) profesional para apoyar el diseño metodológico y pedagógico de la formación experiencial y la transferencia tecnológica, y el desarrollo de los laboratorios prácticos de innovación agropecuaria, para la implementación de la estrategia «Agro Pulso», en el marco del Convenio SCTEI-CD-CC059-2026",
+        "Ref. 150/2026 · En fase de apresentação",
+        "Contratação de consultor PROJETO ABDI – TR 13440",
+        "13 Ene. 2027 · 00:00",
+        "Ref. OEI/LCT/07/2026 · En presentación",
+        "“CONTRATACIÓN DE SERVICIOS DE ALIMENTACIÓN EMPACADA, CATERING Y ALQUILER DE LOCALES PARA LA EJECUCIÓN DE ACTIVIDADES FORMATIVAS E INSTITUCIONALES DEL PROYECTO ‘DISEÑO E IMPLEMENTACIÓN DE LA FORMACIÓN DE DIRECTORES EN SERVICIO EN PRIMERA INFANCIA’.”",
+        "Contratação de consultor PROJETO SECOP/COP-30/PLANEJAMENTO – TR 11979",
+        "Mejoredu y OEI México presentaron la memoria «Un paso adelante de la educación remota de emergencia»",
+        "Noticias | 6 May. 2022",
+        "Adquisición de equipos informáticos"
+      ],
+      "agregadas_n": 25,
+      "quitadas_n": 32,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/30"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-12-03T09:05:11+00:00",
+      "fecha_texto": "03/12/2026 4:05 a. m.",
+      "agregadas": [
+        "Terra Foundation 2027: financiación para exposiciones de arte en Bogotá",
+        "¿Tu museo u organización cultural en Bogotá tiene una propuesta para conectar el arte con nuevas historias, comunidades y perspectivas internacionales? Esta oportunidad puede ayudarte a convertirla en una exposición que inspire a más personas.",
+        "2027-03-02",
+        "Global Citizen y Cisco: premios de USD 250.000 para jóvenes de Bogotá",
+        "¿Tienes entre 18 y 35 años y lideras desde Bogotá una iniciativa que utiliza la tecnología para transformar vidas? Tu trabajo puede recibir reconocimiento y financiación internacional para seguir creciendo.",
+        "Nombre de la oferta: Global Citizen Pr...",
+        "Mi Casa en Bogotá gana premio internacional por priorizar a las mujeres en el acceso a vivienda"
+      ],
+      "agregadas_n": 7,
+      "quitadas_n": 8,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/31"
+    },
+    {
       "slug": "unicef-colombia-convocatorias-para-empresas",
       "nombre": "UNICEF Colombia · convocatorias para empresas",
       "url": "https://www.unicef.org/colombia/convocatorias-para-empresas",
