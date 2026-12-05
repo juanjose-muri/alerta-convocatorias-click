@@ -1,6 +1,80 @@
 {
   "cambios": [
     {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-05T16:23:44+00:00",
+      "fecha_texto": "05/12/2026 11:23 a. m.",
+      "agregadas": [
+        "Licitaciones ( 3406 )",
+        "3401",
+        "8 Dic. 2026 · 23:59",
+        "Ref. 153/2026 · En fase de apresentação",
+        "Contratação de consultor PROJETO MEMP/SEBRAE/2024 – TR 13476",
+        "Nº 622 – Proyecto Druida: cooperación para la educación digital",
+        "Podcast | 20 Mar. 2025",
+        "SERVICIO DE IMPRESIÓN DE TEXTOS",
+        "Convenio entre ABC, el MEC y la OEI para impulsar capacitación docente",
+        "Noticias | 4 Jun. 2013"
+      ],
+      "agregadas_n": 10,
+      "quitadas_n": 11,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/36"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-12-05T16:23:44+00:00",
+      "fecha_texto": "05/12/2026 11:23 a. m.",
+      "agregadas": [
+        "Convocatorias",
+        "Giving Women 2027: apoyo gratuito para organizaciones sociales de Bogotá",
+        "¿Tu organización trabaja para mejorar la vida de mujeres y niñas en Bogotá? Esta oportunidad internacional puede ayudarte a fortalecer sus proyectos, ampliar su impacto y prepararte para nuevos retos.",
+        "Nombre de la oferta: Giving Women Project Cir...",
+        "2026-12-22",
+        "Bayer Foundation 2027: premios de €25.000 para emprendedoras de Bogotá",
+        "¿Lideras un emprendimiento que mejora la salud o la alimentación de tu comunidad? Una iniciativa nacida en Bogotá puede dar el siguiente paso hacia nuevos mercados con financiación, acompañamiento y conexiones internacionales.",
+        "2027-01-25",
+        "MaricáGSEF2027: lleva las iniciativas de economía solidaria de Bogotá al mundo",
+        "¿Tu organización desarrolla una iniciativa que transforma la vida de las comunidades? Desde Bogotá, las experiencias de economía social y solidaria pueden llegar a un escenario internacional para inspirar nuevas soluciones y fortalecer la coopera...",
+        "2027-01-29",
+        "Erasmus Mundus imAGEin 2027: becas para estudiar en Europa desde Bogotá",
+        "¿Sueñas con estudiar en Europa y contribuir a los avances científicos sobre el envejecimiento? Desde Bogotá puedes prepararte para una oportunidad internacional que combina formación académica, investigación y experiencias en diferentes univer...",
+        "2027-03-06",
+        "Mather Institute 2027: premios para investigaciones sobre envejecimiento",
+        "¿Tu investigación puede ayudar a mejorar la calidad de vida de las personas mayores? Desde Bogotá, los avances científicos pueden convertirse en soluciones que inspiren nuevas formas de acompañar el envejecimiento y recibir reconocimiento intern...",
+        "2027-01-27",
+        "Chrysalis Innovation Challenge 2027: premios para innovadores de Bogotá",
+        "¿Tienes una solución innovadora que puede mejorar la salud, el bienestar o el cuidado de las personas? Desde Bogotá, tu emprendimiento puede acceder a una competencia internacional que reconoce ideas convertidas en soluciones reales.",
+        "Nombre de la ...",
+        "2027-01-22",
+        "Melvin Yahr 2027: USD 50.000 para investigar el Parkinson desde Bogotá",
+        "¿Tu investigación puede contribuir a mejorar la vida de las personas con Parkinson? Desde Bogotá, los profesionales de la salud tienen una oportunidad para fortalecer sus proyectos científicos y aportar nuevos conocimientos sobre esta enfermedad....",
+        "2027-01-11",
+        "Congreso WCO 2027 en Viena: premios para investigadores de Bogotá",
+        "¿Sabías que una investigación desarrollada en Bogotá podría recibir reconocimiento en uno de los principales encuentros internacionales sobre salud ósea? El Congreso Mundial sobre Osteoporosis, Osteoartritis y Enfermedades Musculoesqueléticas ..."
+      ],
+      "agregadas_n": 26,
+      "quitadas_n": 31,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/37"
+    },
+    {
+      "slug": "colombia-aprende-men-convocatorias",
+      "nombre": "Colombia Aprende (MEN) · convocatorias",
+      "url": "https://colombiaaprende.edu.co/agenda/convocatorias",
+      "fecha": "2026-12-05T16:23:44+00:00",
+      "fecha_texto": "05/12/2026 11:23 a. m.",
+      "agregadas": [
+        "02/12/2026",
+        "3 de diciembre. Día Internacional de las Personas con Discapacidad"
+      ],
+      "agregadas_n": 2,
+      "quitadas_n": 2,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/38"
+    },
+    {
       "slug": "unicef-colombia-convocatorias-para-empresas",
       "nombre": "UNICEF Colombia · convocatorias para empresas",
       "url": "https://www.unicef.org/colombia/convocatorias-para-empresas",
