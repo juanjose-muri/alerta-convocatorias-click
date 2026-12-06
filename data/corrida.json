@@ -1,7 +1,13 @@
 {
-  "fecha": "2026-12-05T16:23:44+00:00",
-  "fecha_texto": "05/12/2026 11:23 a. m.",
+  "fecha": "2026-12-06T16:24:29+00:00",
+  "fecha_texto": "06/12/2026 11:24 a. m.",
   "revisadas": 13,
-  "cambios": 3,
-  "errores": []
+  "cambios": 1,
+  "errores": [
+    {
+      "slug": "fondo-multidonante-de-la-onu-para-la-paz-convocatorias",
+      "nombre": "Fondo Multidonante de la ONU para la Paz · convocatorias",
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+  ]
 }
