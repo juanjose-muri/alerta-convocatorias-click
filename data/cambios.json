@@ -4,6 +4,24 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-07T20:47:28+00:00",
+      "fecha_texto": "07/12/2026 3:47 p. m.",
+      "agregadas": [
+        "Resumo Executivo da pesquisa Primeiros Anos",
+        "Publicación",
+        "Consultoría del proyecto Eutopía a escala nacional",
+        "Licitación",
+        "OEI Chile y Dirección de Educación Pública firman convenio de colaboración para investigación y trabajo en calidad educativa",
+        "Noticias | 10 Ago. 2021"
+      ],
+      "agregadas_n": 6,
+      "quitadas_n": 6,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/40"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-06T16:24:29+00:00",
       "fecha_texto": "06/12/2026 11:24 a. m.",
       "agregadas": [
