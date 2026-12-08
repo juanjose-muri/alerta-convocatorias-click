@@ -4,6 +4,68 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-08T19:33:11+00:00",
+      "fecha_texto": "08/12/2026 2:33 p. m.",
+      "agregadas": [
+        "Ref. Prestación servicios · Adjudicada",
+        "Ref. Prestación servicios · Desierta",
+        "9 Dic. 2026 · 23:59",
+        "OEI y MEC: «Las escuelas no son un punto de contagio masivo, siempre y cuando se mantengan los protocolos de bioseguridad»",
+        "Noticias | 26 Abr. 2021",
+        "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/25/001 – TR13204",
+        "Servicio de Impresión de Cuadernillos de Actividades Académicas para la Educación Inicial, Escolar Básica y Media"
+      ],
+      "agregadas_n": 7,
+      "quitadas_n": 7,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/41"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-12-08T19:33:11+00:00",
+      "fecha_texto": "08/12/2026 2:33 p. m.",
+      "agregadas": [
+        "Global AI Accelerator 2027: inteligencia artificial para medios independientes",
+        "La inteligencia artificial está transformando la manera de informar y conectar con las audiencias. ¿Cómo aprovechar estas herramientas para fortalecer el periodismo independiente? Esta convocatoria internacional ofrece recursos y conocimientos par...",
+        "2027-01-10",
+        "Global Shining Light Awards 2027: reconocimiento al periodismo de investigación",
+        "Contar historias que revelan realidades difíciles exige valentía, compromiso y rigor. Esta convocatoria internacional es una oportunidad para reconocer el trabajo de periodistas bogotanos que, a pesar de las adversidades, investigan y defienden el ...",
+        "Comunidad, Distrito",
+        "2027-02-28",
+        "MWCapital AWARDS 2027: tecnología e innovación para un futuro sostenible",
+        "¿Tu organización utiliza la tecnología para transformar vidas y construir un futuro más sostenible? Esta convocatoria internacional es una oportunidad para que las soluciones innovadoras que nacen en Bogotá lleguen a nuevos escenarios globales.",
+        "2027-03-15",
+        "Youth Reinventing Cities: talento joven para construir ciudades resilientes",
+        "¿Qué pasaría si las ideas de los jóvenes bogotanos ayudaran a transformar barrios y proteger comunidades frente al cambio climático? Esta convocatoria internacional es una oportunidad para convertir el talento y la creatividad en soluciones urba...",
+        "2027-03-18",
+        "Visita Bogotá y descubre sus aves, humedales, parques y montañas",
+        "07-Dic-2026",
+        "Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de Oferta Internacional de Bogotá"
+      ],
+      "agregadas_n": 16,
+      "quitadas_n": 15,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/42"
+    },
+    {
+      "slug": "fondo-accion-convocatorias",
+      "nombre": "Fondo Acción · convocatorias",
+      "url": "https://fondoaccion.org/convocatorias/",
+      "fecha": "2026-12-08T19:33:11+00:00",
+      "fecha_texto": "08/12/2026 2:33 p. m.",
+      "agregadas": [
+        "Asistente técnico - SolNatura",
+        "Inicio: 7/12/2026",
+        "Cierre: 13/01/2027"
+      ],
+      "agregadas_n": 3,
+      "quitadas_n": 1,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/43"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-07T20:47:28+00:00",
       "fecha_texto": "07/12/2026 3:47 p. m.",
       "agregadas": [
