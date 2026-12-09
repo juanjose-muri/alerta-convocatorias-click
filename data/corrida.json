@@ -1,7 +1,13 @@
 {
-  "fecha": "2026-12-08T19:33:11+00:00",
-  "fecha_texto": "08/12/2026 2:33 p. m.",
+  "fecha": "2026-12-09T22:28:42+00:00",
+  "fecha_texto": "09/12/2026 5:28 p. m.",
   "revisadas": 13,
-  "cambios": 3,
-  "errores": []
+  "cambios": 2,
+  "errores": [
+    {
+      "slug": "fondo-accion-convocatorias",
+      "nombre": "Fondo Acción · convocatorias",
+      "error": "URLError: <urlopen error timed out>"
+    }
+  ]
 }

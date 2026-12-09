@@ -4,6 +4,43 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-09T22:28:42+00:00",
+      "fecha_texto": "09/12/2026 5:28 p. m.",
+      "agregadas": [
+        "Licitaciones ( 3408 )",
+        "3403",
+        "14 Dic. 2026 · 23:59",
+        "Ref. Prestación servicios · En presentación",
+        "Invitación No 009-2026 para la contratación de un (1) profesional para desarrollar el rol de apropiación social de la Ciencia, la Tecnología y la Innovación, en el marco del Convenio SCTEI-CD-CC059-2026",
+        "Invitación No 008-2026 para la contratación de un (1) profesional para apoyar técnicamente la implementación, puesta en marcha y validación de los activos tecnológicos de las Unidades Demostrativas y de Validación Tecnológica Agropecuaria (UDVTA) y su transferencia a los productores, para la implementación de la estrategia «Agro Pulso», en el marco del Convenio SCTEI-CD-CC059-2026",
+        "A OEI adverte que a pandemia, a mudança climática e a digitalização são os grandes desafios para a educação",
+        "Noticias | 22 Ene. 2021",
+        "La OEI y la CGT firmaron un acuerdo de cooperación",
+        "Noticias | 3 Dic. 2021",
+        "Novo Boletim Informativo de OEI Colômbia, já disponível",
+        "Noticias | 9 Sep. 2019"
+      ],
+      "agregadas_n": 12,
+      "quitadas_n": 12,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/44"
+    },
+    {
+      "slug": "fundacion-bolivar-davivienda-convocatorias",
+      "nombre": "Fundación Bolívar Davivienda · convocatorias",
+      "url": "https://www.fundacionbolivardavivienda.org/convocatorias/",
+      "fecha": "2026-12-09T22:28:42+00:00",
+      "fecha_texto": "09/12/2026 5:28 p. m.",
+      "agregadas": [
+        "Fecha de cierre: 10 de enero de 2027"
+      ],
+      "agregadas_n": 1,
+      "quitadas_n": 1,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/45"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-08T19:33:11+00:00",
       "fecha_texto": "08/12/2026 2:33 p. m.",
       "agregadas": [
