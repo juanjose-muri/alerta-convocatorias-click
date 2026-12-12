@@ -4,6 +4,23 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-12T23:08:08+00:00",
+      "fecha_texto": "12/12/2026 6:08 p. m.",
+      "agregadas": [
+        "El presidente del Consejo Asesor de la OEI defiende «la inclusión como esencia del sistema educativo» en una conferencia en la Universidad Lusófona",
+        "Noticias | 29 Jul. 2026",
+        "Monografías y series, Número 244 – Octubre 2017",
+        "Noticias | 31 Oct. 2017",
+        "CONTRATACIÓN DE TRES CONSULTORES INDIVIDUALES COMO EDITORES PARA LA ELABORACIÓN DE PROGRAMAS DE ESTUDIO Y EDICIÓN LOS RECURSOS DIDÁCTICOS DE ESTUDIANTES Y DOCENTES PARA BÁSICA GENERAL EN LA ASIGNATURA DE ESPAÑOL"
+      ],
+      "agregadas_n": 5,
+      "quitadas_n": 5,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/51"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-12T00:32:21+00:00",
       "fecha_texto": "11/12/2026 7:32 p. m.",
       "agregadas": [
