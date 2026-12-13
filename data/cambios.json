@@ -4,6 +4,22 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-13T22:52:14+00:00",
+      "fecha_texto": "13/12/2026 5:52 p. m.",
+      "agregadas": [
+        "Proceso Simplificado No.013-23",
+        "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/21/002 – TR 11576",
+        "La OEI y ATEI firman un acuerdo para impulsar contenidos educativos, culturales y científicos audiovisuales en Iberoamérica",
+        "Noticias | 24 Mar. 2021"
+      ],
+      "agregadas_n": 4,
+      "quitadas_n": 5,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/52"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-12T23:08:08+00:00",
       "fecha_texto": "12/12/2026 6:08 p. m.",
       "agregadas": [
