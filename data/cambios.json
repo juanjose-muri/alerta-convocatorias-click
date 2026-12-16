@@ -4,6 +4,24 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-16T17:58:42+00:00",
+      "fecha_texto": "16/12/2026 12:58 p. m.",
+      "agregadas": [
+        "Seminario internacional en Costa Rica sobre competencia lectora, primera infancia y lectura en soporte digitaL (Proyecto 6)",
+        "Proyecto",
+        "Llega CIB Fest 2025: el festival que celebra la diversidad cultural iberoamericana en Madrid",
+        "Nota de prensa | 26 Sep. 2025",
+        "“Estudio de Grabación y Producción de Audio para la serie bilingüe (español – ngäbere) de 216 programas de audio interactivo para el currículo bilingüe de matemáticas (serie 1 biling…",
+        "Licitación"
+      ],
+      "agregadas_n": 6,
+      "quitadas_n": 6,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/58"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-16T02:57:31+00:00",
       "fecha_texto": "15/12/2026 9:57 p. m.",
       "agregadas": [
