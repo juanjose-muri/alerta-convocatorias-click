@@ -4,6 +4,65 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-17T14:24:05+00:00",
+      "fecha_texto": "17/12/2026 9:24 a. m.",
+      "agregadas": [
+        "Licitaciones ( 3419 )",
+        "3414",
+        "26 Ene. 2027 · 15:00",
+        "Ref. LIC-001-2026-UP-OEI · En presentación",
+        "LIC-001-2026-UP-OEI-CONTRATACIÓN DE FIRMA CONSULTORA ESPECIALIZADA PARA EL FORTALECIMIENTO DE LOS PROCESOS DE REVISIÓN CURRICULAR DE LOS PLANES DE ESTUDIO Y ACTUALIZACIÓN DE PROGRAMAS DE ASIGNATURAS DE LA FACULTAD DE CIENCIAS NATURALES, EXACTAS Y TECNOLOGÍA DE LA UNIVERSIDAD DE PANAMÁ",
+        "18 Ene. 2027 · 00:00",
+        "Ref. OEI/SIM/19/2026 · En presentación",
+        "AUDITORÍA EXTERNA FINANCIERA Y DE CUMPLIMIENTO PARA EL CONTRATO No. MINEDUCYT 11/2025 BIRF-9067-SV DENOMINADO «CONSULTORÍA PARA DISEÑO E IMPLEMENTACIÓN DE LA FORMACIÓN DE DOCENTES EN SERVICIO EN PRIMERA INFANCIA»",
+        "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/22/002 – TR 8861",
+        "ADQUISICIÓN, DE MATERIAL COMPLEMENTARIO PARA LA IMPLEMENTACIÓN DEL PROGRAMA ARI TAEN JADENKÄ PRIMER GRADO, DE LOS CENTROS EDUCATIVOS UBICADOS EN LA REGIÓN DE KODRI, NEDRINI Y ÑOKRIBO DEL COMPONENTE 3",
+        "III Foro Universitario de Iberoamérica en Democracia: La crisis del multilateralismo, espejo de la crisis democrática",
+        "Evento"
+      ],
+      "agregadas_n": 12,
+      "quitadas_n": 11,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/59"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-12-17T14:24:05+00:00",
+      "fecha_texto": "17/12/2026 9:24 a. m.",
+      "agregadas": [
+        "NED 2027: subvenciones para fortalecer la democracia y la sociedad civil",
+        "¿Tu organización desarrolla iniciativas que promueven los derechos humanos, la participación ciudadana o el fortalecimiento de la sociedad civil? Desde el #BoletindeOfertaInternacional te compartimos una oportunidad para acceder a recursos de coop...",
+        "2027-01-27",
+        "Khalifa University 2027: becas de hasta el 100 % de matrícula en Emiratos",
+        "¿Te imaginas estudiar una carrera profesional en Emiratos Árabes Unidos y fortalecer tus conocimientos en ciencia, tecnología e innovación? Desde el #BoletindeOfertaInternacional te compartimos una oportunidad para proyectar tu futuro académico ...",
+        "2027-02-01",
+        "EuroHPC 2027: hasta 50.000 euros para investigación en IA y supercomputación",
+        "¿Te imaginas que una investigación desarrollada en Bogotá contribuya a resolver desafíos globales mediante la inteligencia artificial y la supercomputación? Desde el #BoletindeOfertaInternacional, te compartimos una oportunidad para fortalecer l...",
+        "2027-01-25"
+      ],
+      "agregadas_n": 9,
+      "quitadas_n": 15,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/60"
+    },
+    {
+      "slug": "fundacion-bolivar-davivienda-convocatorias",
+      "nombre": "Fundación Bolívar Davivienda · convocatorias",
+      "url": "https://www.fundacionbolivardavivienda.org/convocatorias/",
+      "fecha": "2026-12-17T14:24:05+00:00",
+      "fecha_texto": "17/12/2026 9:24 a. m.",
+      "agregadas": [
+        "Fecha de cierre: Hasta agotar cupos.",
+        "100 becas para micro y pequeñas empresas que quieren crecer con formación virtual, 8 encuentros en vivo y herramientas aplicables desde el primer día."
+      ],
+      "agregadas_n": 2,
+      "quitadas_n": 2,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/61"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-16T17:58:42+00:00",
       "fecha_texto": "16/12/2026 12:58 p. m.",
       "agregadas": [
