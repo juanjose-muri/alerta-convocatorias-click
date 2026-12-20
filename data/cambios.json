@@ -4,6 +4,23 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-20T13:22:01+00:00",
+      "fecha_texto": "20/12/2026 8:22 a. m.",
+      "agregadas": [
+        "Apoyo al Proyecto de Fortalecimiento del Sistema de Inversión Pública",
+        "Proyecto",
+        "Migración: un encuentro de convivencia e integración",
+        "Noticias | 31 May. 2018",
+        "CONSULTORIA NACIONAL PARA LA REALIZACIÓN DE TALLERES PARA LA ELABORACIÓN DEL DISEÑO CURRICULAR DE LA TECNICATURA DOCENTE EN EFTP"
+      ],
+      "agregadas_n": 5,
+      "quitadas_n": 5,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/66"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-19T13:15:19+00:00",
       "fecha_texto": "19/12/2026 8:15 a. m.",
       "agregadas": [
