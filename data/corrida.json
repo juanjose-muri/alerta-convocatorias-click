@@ -1,18 +1,7 @@
 {
-  "fecha": "2026-12-20T13:22:01+00:00",
-  "fecha_texto": "20/12/2026 8:22 a. m.",
+  "fecha": "2026-12-21T16:53:05+00:00",
+  "fecha_texto": "21/12/2026 11:53 a. m.",
   "revisadas": 13,
-  "cambios": 1,
-  "errores": [
-    {
-      "slug": "colombia-aprende-men-convocatorias",
-      "nombre": "Colombia Aprende (MEN) · convocatorias",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "slug": "men-becas-y-convocatorias-de-cooperacion-internacional",
-      "nombre": "MEN · becas y convocatorias de cooperación internacional",
-      "error": "URLError: <urlopen error timed out>"
-    }
-  ]
+  "cambios": 2,
+  "errores": []
 }

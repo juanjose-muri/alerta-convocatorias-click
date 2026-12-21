@@ -4,6 +4,37 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-21T16:53:05+00:00",
+      "fecha_texto": "21/12/2026 11:53 a. m.",
+      "agregadas": [
+        "Red Federal para la Cooperación Interprovincial 2022",
+        "El Secretario General se reúne con el Canciller de Brasil para fortalecer relaciones",
+        "Noticias | 20 Sep. 2023",
+        "“Navidad Iberoamericana”, Concierto navideño del Coro Iberoamericano de Madrid",
+        "Evento"
+      ],
+      "agregadas_n": 5,
+      "quitadas_n": 5,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/67"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-12-21T16:53:05+00:00",
+      "fecha_texto": "21/12/2026 11:53 a. m.",
+      "agregadas": [
+        "Bogotá en modo vacaciones: planes para disfrutar enero de 2027 entre naturaleza, cultura y entretenimiento",
+        "20-Dic-2026"
+      ],
+      "agregadas_n": 2,
+      "quitadas_n": 2,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/68"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-20T13:22:01+00:00",
       "fecha_texto": "20/12/2026 8:22 a. m.",
       "agregadas": [
