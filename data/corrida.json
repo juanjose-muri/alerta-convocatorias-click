@@ -1,7 +1,13 @@
 {
-  "fecha": "2026-12-22T15:00:18+00:00",
-  "fecha_texto": "22/12/2026 10:00 a. m.",
+  "fecha": "2026-12-23T14:54:39+00:00",
+  "fecha_texto": "23/12/2026 9:54 a. m.",
   "revisadas": 13,
-  "cambios": 2,
-  "errores": []
+  "cambios": 3,
+  "errores": [
+    {
+      "slug": "colombia-aprende-men-convocatorias",
+      "nombre": "Colombia Aprende (MEN) · convocatorias",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  ]
 }

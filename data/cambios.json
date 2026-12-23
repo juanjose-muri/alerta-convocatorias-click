@@ -4,6 +4,70 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-23T14:54:39+00:00",
+      "fecha_texto": "23/12/2026 9:54 a. m.",
+      "agregadas": [
+        "Licitaciones ( 3431 )",
+        "3426",
+        "CONTRATACIÓN DE LOS SERVICIOS DE GESTIÓN DE VIAJES DE LA OFICINA NACIONAL DE REPÚBLICA DOMINICANA DE LA ORGANIZACIÓN DE ESTADOS IBEROAMERICANOS OEI-03-2026",
+        "OEI oferece ao ISCED um conjunto de bibliografia de referência no quadro do Projeto Geogebra",
+        "Noticias | 23 May. 2019",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA EL APOYO EN LA ELABORACION DE ESTUDIOS DE MERCADO PARA LA ORGANIZACIÓN DE ESTADOS IBEROAMERICANOS OEI"
+      ],
+      "agregadas_n": 6,
+      "quitadas_n": 6,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/71"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-12-23T14:54:39+00:00",
+      "fecha_texto": "23/12/2026 9:54 a. m.",
+      "agregadas": [
+        "GlobalWIIN 2027: premios internacionales al talento innovador femenino",
+        "¿Eres una mujer emprendedora, inventora o innovadora y quieres que tu trabajo sea reconocido internacionalmente? Esta convocatoria te ofrece una oportunidad para visibilizar tus logros y proyectar tu talento en escenarios globales.",
+        "Nombre de la ofer...",
+        "2027-02-12",
+        "Imagine Next 2027: lleva tus soluciones sostenibles a San Francisco",
+        "¿Tienes una innovación que puede contribuir a proteger el planeta y mejorar la calidad de vida de las comunidades? Esta convocatoria internacional te permitirá presentar tus soluciones ante expertos, líderes empresariales e inversionistas de dife...",
+        "2027-02-28",
+        "Startup Grind 2027: competencia global de startups con sede en Bogotá",
+        "¿Te imaginas presentar tu emprendimiento ante inversionistas internacionales y llevarlo hasta Silicon Valley? Bogotá será una de las ciudades participantes en esta competencia global que busca reconocer el talento, la innovación y el potencial de...",
+        "2027-02-15",
+        "Global Startup Pitch 2027: lleva tu emprendimiento turístico a Londres",
+        "¿Tu emprendimiento desarrolla soluciones tecnológicas que pueden transformar el turismo, los viajes o la hotelería? Esta competencia internacional te ofrece una oportunidad para presentar tu negocio ante expertos del sector y conectar con potencia...",
+        "Echoing Green abre oportunidades para fortalecer emprendimientos sociales",
+        "¿Lideras un emprendimiento que busca transformar tu comunidad? Echoing Green te ofrece una oportunidad para fortalecer tu iniciativa, conectar con una comunidad internacional de innovadores y acceder a futuras oportunidades de financiación.",
+        "Nombre ...",
+        "2027-03-31",
+        "OPS 2027: reconocimiento y apoyo a proyectos de innovación social en salud",
+        "¿Lideras una iniciativa que contribuye a mejorar la salud y el bienestar de tu comunidad? Esta convocatoria internacional te permitirá fortalecer tu proyecto, acceder a conocimientos especializados y compartir tus experiencias con otros innovadores...",
+        "2027-02-21",
+        "Eisenhower Fellowships 2027: oportunidad para emprendedores innovadores",
+        "¿Lideras una empresa que genera impacto social y quieres llevar tus conocimientos, experiencias y soluciones más allá de las fronteras? Estados Unidos te ofrece una oportunidad para fortalecer tus capacidades empresariales y construir alianzas int..."
+      ],
+      "agregadas_n": 21,
+      "quitadas_n": 26,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/72"
+    },
+    {
+      "slug": "minciencias-convocatorias",
+      "nombre": "MinCiencias · convocatorias",
+      "url": "https://minciencias.gov.co/convocatorias/todas",
+      "fecha": "2026-12-23T14:54:39+00:00",
+      "fecha_texto": "23/12/2026 9:54 a. m.",
+      "agregadas": [
+        "Inicio"
+      ],
+      "agregadas_n": 1,
+      "quitadas_n": 1,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/73"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-22T15:00:18+00:00",
       "fecha_texto": "22/12/2026 10:00 a. m.",
       "agregadas": [
