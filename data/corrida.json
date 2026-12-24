@@ -1,13 +1,13 @@
 {
-  "fecha": "2026-12-23T14:54:39+00:00",
-  "fecha_texto": "23/12/2026 9:54 a. m.",
+  "fecha": "2026-12-24T14:52:28+00:00",
+  "fecha_texto": "24/12/2026 9:52 a. m.",
   "revisadas": 13,
-  "cambios": 3,
+  "cambios": 4,
   "errores": [
     {
-      "slug": "colombia-aprende-men-convocatorias",
-      "nombre": "Colombia Aprende (MEN) · convocatorias",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "slug": "fondo-multidonante-de-la-onu-para-la-paz-convocatorias",
+      "nombre": "Fondo Multidonante de la ONU para la Paz · convocatorias",
+      "error": "URLError: <urlopen error timed out>"
     }
   ]
 }
