@@ -1,13 +1,7 @@
 {
-  "fecha": "2026-12-24T14:52:28+00:00",
-  "fecha_texto": "24/12/2026 9:52 a. m.",
+  "fecha": "2026-12-25T14:47:57+00:00",
+  "fecha_texto": "25/12/2026 9:47 a. m.",
   "revisadas": 13,
-  "cambios": 4,
-  "errores": [
-    {
-      "slug": "fondo-multidonante-de-la-onu-para-la-paz-convocatorias",
-      "nombre": "Fondo Multidonante de la ONU para la Paz · convocatorias",
-      "error": "URLError: <urlopen error timed out>"
-    }
-  ]
+  "cambios": 3,
+  "errores": []
 }
