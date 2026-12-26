@@ -4,6 +4,24 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-26T14:12:19+00:00",
+      "fecha_texto": "26/12/2026 9:12 a. m.",
+      "agregadas": [
+        "La OEI firmó un acta de cooperación conjunta con la CONEAU",
+        "Noticias | 21 Jun. 2022",
+        "OEI Costa Rica presenta el primer video sobre Parque Nacional del Agua",
+        "Noticias | 27 Ene. 2021",
+        "Vota por las mejores experiencias del concurso «A Ciencia Cierta» de la OEI y Minciencias",
+        "Noticias | 4 Ago. 2022"
+      ],
+      "agregadas_n": 6,
+      "quitadas_n": 6,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/81"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-25T14:47:57+00:00",
       "fecha_texto": "25/12/2026 9:47 a. m.",
       "agregadas": [
