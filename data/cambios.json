@@ -4,6 +4,52 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-27T14:36:41+00:00",
+      "fecha_texto": "27/12/2026 9:36 a. m.",
+      "agregadas": [
+        "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/22/001 – TR 8916",
+        "Licitación",
+        "Solicitud de expresión de interés: Técnico para la revisión y validación de los recursos educativos de",
+        "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/17/003 – TR – 9875"
+      ],
+      "agregadas_n": 4,
+      "quitadas_n": 6,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/82"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-12-27T14:36:41+00:00",
+      "fecha_texto": "27/12/2026 9:36 a. m.",
+      "agregadas": [
+        "¡Expón tu talento artístico en una muestra internacional en República Checa!",
+        "Las vacaciones son momentos para descubrir nuevos lugares, compartir experiencias y despertar la imaginación. Una exposición internacional invita a niñas, niños y adolescentes de Bogotá a representar estas experiencias mediante sus creaciones ar...",
+        "2027-02-12",
+        "¡Proyecta el talento artístico infantil de Bogotá en el concurso Global Canvas!",
+        "La naturaleza está llena de pequeños y grandes constructores que contribuyen al equilibrio de nuestro planeta. Una competencia internacional invita a niñas, niños y adolescentes de Bogotá a descubrirlos y representarlos a través del arte.",
+        "Nombr...",
+        "2027-02-16",
+        "¡Niñas, niños y adolescentes de Bogotá pueden llevar su arte al mundo!",
+        "¿Qué podemos aprender de los animales y cómo podemos convivir mejor con ellos? Una competencia internacional invita a niñas, niños y adolescentes de Bogotá a expresar su amor por la naturaleza mediante el dibujo y la pintura.",
+        "Nombre de la ofert...",
+        "2027-02-07",
+        "¡Gana hasta USD 1.000 creando arte para proteger el planeta!",
+        "El arte tiene el poder de transformar nuestra manera de comprender el mundo. Una competencia internacional invita a estudiantes de Bogotá a utilizar su creatividad para generar conciencia ambiental y combatir la desinformación.",
+        "Nombre de la oferta:...",
+        "2027-06-01",
+        "¡Estudiantes de Bogotá pueden ganar hasta 1.000 libras por sus ideas climáticas!",
+        "¿Cómo deberían responder los líderes mundiales ante fenómenos climáticos extremos como El Niño? Las nuevas generaciones tienen mucho que aportar, y esta competencia internacional les permitirá compartir sus ideas, preocupaciones y propuestas ...",
+        "2027-03-01"
+      ],
+      "agregadas_n": 18,
+      "quitadas_n": 22,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/83"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-26T14:12:19+00:00",
       "fecha_texto": "26/12/2026 9:12 a. m.",
       "agregadas": [
