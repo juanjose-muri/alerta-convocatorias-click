@@ -4,6 +4,52 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-28T17:52:11+00:00",
+      "fecha_texto": "28/12/2026 12:52 p. m.",
+      "agregadas": [
+        "Presentación de la convocatoria de la V edición del Premio Óscar Arnulfo Romero en Cuba",
+        "Noticias | 14 Mar. 2024",
+        "Nº 276 – Vida libre de violencia para niñas y adolescentes",
+        "Podcast | 25 Nov. 2021",
+        "OEI apresenta ações desenvolvidas na Ibero-América na terceira reunião do Grupo de Trabalho de Educação do G20",
+        "Nota de prensa | 9 Jul. 2024"
+      ],
+      "agregadas_n": 6,
+      "quitadas_n": 4,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/84"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-12-28T17:52:11+00:00",
+      "fecha_texto": "28/12/2026 12:52 p. m.",
+      "agregadas": [
+        "Visita Usaquén en Bogotá y recorre sus calles históricas con planes únicos",
+        "27-Dic-2026"
+      ],
+      "agregadas_n": 2,
+      "quitadas_n": 2,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/85"
+    },
+    {
+      "slug": "colombia-aprende-men-convocatorias",
+      "nombre": "Colombia Aprende (MEN) · convocatorias",
+      "url": "https://colombiaaprende.edu.co/agenda/convocatorias",
+      "fecha": "2026-12-28T17:52:11+00:00",
+      "fecha_texto": "28/12/2026 12:52 p. m.",
+      "agregadas": [
+        "14/12/2026",
+        "Consejos únicos de ciberseguridad que quizás aún no estés utilizando"
+      ],
+      "agregadas_n": 2,
+      "quitadas_n": 2,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/86"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-27T14:36:41+00:00",
       "fecha_texto": "27/12/2026 9:36 a. m.",
       "agregadas": [
