@@ -1,6 +1,62 @@
 {
   "cambios": [
     {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2026-12-31T15:19:12+00:00",
+      "fecha_texto": "31/12/2026 10:19 a. m.",
+      "agregadas": [
+        "Licitaciones ( 3433 )",
+        "3428",
+        "Colombia",
+        "18 Ene. 2027 · 23:59",
+        "(Hora COL)",
+        "Ref. Prestación servicios · En presentación",
+        "Invitación No 010-2026 para la contratación de transporte de personas para las actividades presenciales, en el marco del Convenio SCTEI-CD-CC059-2026",
+        "Mecanismo de evaluación de desempeño docente para la mejora en la Educación",
+        "Noticias | 23 Oct. 2018",
+        "Primer encuentro con equipos directivos de jardines municipales y maternales del municipio de Tres de Febrero",
+        "Noticias | 15 Oct. 2020",
+        "Nº 589 -Uso de herramientas digitales en la preservación lingüística",
+        "Podcast | 26 Nov. 2024"
+      ],
+      "agregadas_n": 13,
+      "quitadas_n": 10,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/92"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2026-12-31T15:19:12+00:00",
+      "fecha_texto": "31/12/2026 10:19 a. m.",
+      "agregadas": [
+        "España: becas parciales de hasta el 35 % para formación en construcción de paz",
+        "Construir sociedades pacíficas, inclusivas y resilientes requiere profesionales preparados para prevenir conflictos, gestionar crisis y promover el diálogo. Helsinki España ofrece una oportunidad de formación internacional para fortalecer estas c...",
+        "2027-04-01",
+        "Mercatus Center ofrece becas de formación en economía política y gobernanza",
+        "Comprender cómo funcionan las instituciones, los mercados y las políticas públicas es fundamental para desarrollar soluciones innovadoras frente a los desafíos sociales y económicos de nuestra ciudad.",
+        "Nombre de la oferta: Mercatus Fellowship 202...",
+        "Erasmus Mundus ofrece becas en biología celular, neurociencias y biomedicina",
+        "¿Te apasiona la investigación científica y quieres contribuir al descubrimiento de nuevas alternativas terapéuticas? Europa abre sus puertas a jóvenes talentos interesados en comprender el funcionamiento celular y avanzar en el campo de la medic...",
+        "Erasmus Mundus ofrece becas para estudiar una maestría en matemáticas en Europa",
+        "Las matemáticas son una herramienta fundamental para desarrollar soluciones innovadoras frente a los desafíos de la sociedad. Ahora, los profesionales de Bogotá tienen una oportunidad para fortalecer sus conocimientos científicos y tecnológicos ...",
+        "2027-02-17",
+        "La OIT ofrece curso internacional sobre formación y aprendizaje laboral",
+        "Fortalecer las competencias laborales y conectar la educación con las necesidades del mercado de trabajo es fundamental para generar oportunidades de empleo digno y contribuir al desarrollo económico de Bogotá.",
+        "Nombre de la oferta: Curso de aprend...",
+        "2027-02-15",
+        "Capilano University ofrece becas de hasta 56.000 dólares canadienses",
+        "¿Sueñas con estudiar en Canadá y convertir tu excelencia académica y liderazgo en nuevas oportunidades? Capilano University abre una convocatoria para jóvenes que desean continuar su formación profesional en un entorno internacional.",
+        "Brunéi Darussalam ofrece becas para estudiar pregrado y maestría en 2027",
+        "¿Te imaginas estudiar en el sudeste asiático, conocer nuevas culturas y adquirir conocimientos que contribuyan al desarrollo de Bogotá? El Gobierno de Brunéi Darussalam abre las puertas a estudiantes internacionales que desean continuar su formac..."
+      ],
+      "agregadas_n": 19,
+      "quitadas_n": 25,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/93"
+    },
+    {
       "slug": "unicef-colombia-convocatorias-para-empresas",
       "nombre": "UNICEF Colombia · convocatorias para empresas",
       "url": "https://www.unicef.org/colombia/convocatorias-para-empresas",
