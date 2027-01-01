@@ -4,6 +4,35 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2027-01-01T15:51:15+00:00",
+      "fecha_texto": "01/01/2027 10:51 a. m.",
+      "agregadas": [
+        "Reunión de trabajo entre la OEI Argentina y la Embajada de Bolivia",
+        "Noticias | 9 Sep. 2022",
+        "El gerente del Sector Social de BID en la OEI",
+        "Noticias | 23 Feb. 2024",
+        "ESPECIALISTA EN INFORMÁTICA",
+        "Licitación"
+      ],
+      "agregadas_n": 6,
+      "quitadas_n": 6,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/94"
+    },
+    {
+      "slug": "minculturas-convocatorias",
+      "nombre": "MinCulturas · convocatorias",
+      "url": "https://www.mincultura.gov.co/convocatorias",
+      "fecha": "2027-01-01T15:51:15+00:00",
+      "fecha_texto": "01/01/2027 10:51 a. m.",
+      "agregadas": [],
+      "agregadas_n": 0,
+      "quitadas_n": 58,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/95"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2026-12-31T15:19:12+00:00",
       "fecha_texto": "31/12/2026 10:19 a. m.",
       "agregadas": [
