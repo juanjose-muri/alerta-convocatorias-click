@@ -4,6 +4,40 @@
       "slug": "oei-licitaciones-todas-las-sedes",
       "nombre": "OEI · licitaciones (todas las sedes)",
       "url": "https://oei.int/licitaciones-y-convocatorias/",
+      "fecha": "2027-01-02T14:30:34+00:00",
+      "fecha_texto": "02/01/2027 9:30 a. m.",
+      "agregadas": [
+        "Acciones conmemorativas, medidas de satisfacción y de reparación integral, verdad, reconocimiento de responsabilidades y reconciliación a las víctimas del conflicto armado en el marco de la consolidación de Bogotá-Región como epicentro de paz y reconciliación y de la implementación del Acuerdo de Paz en el Distrito Capital.",
+        "Proyecto",
+        "La reestructuración del Fondo Amazonía protege a los donantes contra los cambios políticos, dice el representante noruego",
+        "Nota de prensa | 24 Jul. 2024",
+        "Contratación de Experto para la Elaboración de los Criterios de Calidad Genéricos para la Evaluación y Acreditación de Carreras correspondientes a Áreas de las Ciencias Empresariales"
+      ],
+      "agregadas_n": 5,
+      "quitadas_n": 5,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/96"
+    },
+    {
+      "slug": "alcaldia-de-bogota-boletin-de-oferta-internacional",
+      "nombre": "Alcaldía de Bogotá · boletín de oferta internacional",
+      "url": "https://bogota.gov.co/boletin-de-oferta-internacional/",
+      "fecha": "2027-01-02T14:30:34+00:00",
+      "fecha_texto": "02/01/2027 9:30 a. m.",
+      "agregadas": [
+        "Calle de los Anticuarios: un viaje entre objetos con historia, arte y diseño en Bogotá ¡Visita esta cuadra en Chapinero!",
+        "02-Ene-2027",
+        "Visita la Plaza de Mercado La Perseverancia en Bogotá y disfruta de su gastronomía: ajiaco, sanchoco y más sabores",
+        "01-Ene-2027",
+        "Visita Tocancipá, Sopó, Zipaquirá o Chingaza a pocas horas de Bogotá: planes para cambiar de aire, descubrir y disfrutar"
+      ],
+      "agregadas_n": 5,
+      "quitadas_n": 6,
+      "aviso": "https://github.com/juanjose-muri/alerta-convocatorias-click/issues/97"
+    },
+    {
+      "slug": "oei-licitaciones-todas-las-sedes",
+      "nombre": "OEI · licitaciones (todas las sedes)",
+      "url": "https://oei.int/licitaciones-y-convocatorias/",
       "fecha": "2027-01-01T15:51:15+00:00",
       "fecha_texto": "01/01/2027 10:51 a. m.",
       "agregadas": [
